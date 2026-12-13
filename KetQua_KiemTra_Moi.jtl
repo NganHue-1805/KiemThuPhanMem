@@ -1,0 +1,451 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795419953237,130,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25790,188,2,2,https://kiem-thu-dam-bao-chat-luong.vercel.app/,123,0,87
+1795419952763,604,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25794,188,2,2,https://kiem-thu-dam-bao-chat-luong.vercel.app/,597,0,561
+1795419953370,307,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,true,,475,200,2,2,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,307,0,0
+1795419953370,324,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,true,,475,200,2,2,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,324,0,0
+1795419953768,100,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25785,188,3,3,https://kiem-thu-dam-bao-chat-luong.vercel.app/,98,0,69
+1795419953869,264,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,true,,475,200,3,3,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,264,0,0
+1795419953677,528,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,true,,751,202,3,3,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,528,0,0
+1795419953695,524,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,true,,751,202,3,3,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,524,0,0
+1795419954300,101,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25782,188,4,4,https://kiem-thu-dam-bao-chat-luong.vercel.app/,99,0,67
+1795419954220,298,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,true,,12117,197,4,4,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,295,0,0
+1795419954133,533,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,true,,751,202,4,4,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,533,0,0
+1795419954401,269,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,true,,475,200,4,4,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,269,0,0
+1795419954205,504,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,true,,12117,197,4,4,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,502,0,0
+1795419954833,97,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25795,188,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/,95,0,67
+1795419954666,279,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,true,,12117,197,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,278,0,0
+1795419954930,252,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,true,,475,200,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,252,0,0
+1795419954670,519,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,true,,751,202,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,519,0,0
+1795419954518,796,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,true,,22653,192,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,794,0,0
+1795419955365,99,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25783,188,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/,97,0,68
+1795419955190,282,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,true,,12117,197,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,281,0,0
+1795419954710,772,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,true,,22653,192,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,770,0,0
+1795419954945,724,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,true,,22653,192,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,721,0,0
+1795419955183,522,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,true,,751,202,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,521,0,0
+1795419955464,277,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,true,,475,200,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,277,0,0
+1795419955472,497,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,true,,22653,192,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,496,0,0
+1795419955705,287,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,true,,12117,197,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,286,0,0
+1795419955899,96,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25782,188,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/,93,0,64
+1795419955741,516,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,true,,751,202,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,515,0,0
+1795419955995,278,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,true,,475,200,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,278,0,0
+1795419956432,94,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25785,188,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/,92,0,63
+1795419956257,285,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,true,,12117,197,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,284,0,0
+1795419955315,1258,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,true,,14498,194,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,1257,0,0
+1795419956574,35,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25790,188,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/,33,0,0
+1795419955993,734,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,true,,22653,192,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,732,0,0
+1795419955483,1280,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,true,,14498,194,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,1279,0,0
+1795419956764,30,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25794,188,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/,29,0,0
+1795419956274,521,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,true,,751,202,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,521,0,0
+1795419956526,269,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,true,,475,200,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,269,0,0
+1795419956610,263,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,true,,475,200,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,263,0,0
+1795419955669,1266,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,true,,14498,194,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,1266,0,0
+1795419956936,31,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25785,188,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/,29,0,0
+1795419956964,96,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25791,188,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/,94,0,65
+1795419956795,279,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,true,,12117,197,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,277,0,0
+1795419956795,296,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,true,,475,200,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,296,0,0
+1795419956542,564,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,true,,22653,192,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,562,0,0
+1795419955969,1166,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,true,,14498,194,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,1164,0,0
+1795419957136,33,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25782,188,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/,31,0,0
+1795419956968,250,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,true,,475,200,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,250,0,0
+1795419957060,250,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,true,,475,200,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,250,0,0
+1795419956795,527,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,true,,751,202,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,527,0,0
+1795419956874,499,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,true,,751,202,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,499,0,0
+1795419957169,282,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,true,,475,200,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,282,0,0
+1795419956728,760,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,true,,14498,194,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,759,0,0
+1795419957489,31,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25795,188,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/,28,0,0
+1795419957074,504,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,true,,22653,192,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,502,0,0
+1795419957322,265,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,true,,12117,197,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,265,0,0
+1795419957498,94,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25798,188,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/,92,0,64
+1795419957091,502,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,true,,751,202,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,502,0,0
+1795419957373,263,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,true,,12117,197,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,262,0,0
+1795419957218,506,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,true,,751,202,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,506,0,0
+1795419957520,267,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,true,,475,200,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,267,0,0
+1795419957311,499,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,true,,751,202,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,499,0,0
+1795419957593,253,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,true,,475,200,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,253,0,0
+1795419957106,791,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,true,,14498,194,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,790,0,0
+1795419957593,308,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,true,,12117,197,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,307,0,0
+1795419957898,31,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25783,188,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/,29,0,0
+1795419957451,511,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,true,,751,202,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,510,0,0
+1795419957724,273,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,true,,12117,197,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,272,0,0
+1795419957810,268,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,true,,12117,197,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,267,0,0
+1795419957588,497,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,true,,22653,192,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,494,0,0
+1795419958031,92,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25780,188,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/,91,0,63
+1795419957929,272,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,true,,475,200,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,272,0,0
+1795419957962,275,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,true,,12117,197,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,273,0,0
+1795419957788,526,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,true,,751,202,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,526,0,0
+1795419957846,504,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,true,,751,202,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,504,0,0
+1795419958124,278,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,true,,475,200,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,278,0,0
+1795419957901,522,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,true,,22653,192,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,519,0,0
+1795419957578,891,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,true,,14498,194,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,890,0,0
+1795419957997,484,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,true,,22653,192,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,482,0,0
+1795419958469,30,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25782,188,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/,29,0,0
+1795419958314,266,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,true,,12117,197,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,265,0,0
+1795419958350,276,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,true,,12117,197,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,276,0,0
+1795419958078,572,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,true,,22653,192,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,569,0,0
+1795419958564,98,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25779,188,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/,94,0,64
+1795419958202,511,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,true,,751,202,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,511,0,0
+1795419958237,499,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,true,,22653,192,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,496,0,0
+1795419958500,273,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,true,,475,200,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,273,0,0
+1795419958085,754,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,true,,14498,194,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,752,0,0
+1795419958840,62,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25785,188,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/,59,0,0
+1795419958403,504,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,true,,751,202,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,504,0,0
+1795419958663,284,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,true,,475,200,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,284,0,0
+1795419958713,262,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,true,,12117,197,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,261,0,0
+1795419958580,548,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,true,,22653,192,13,13,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,546,0,0
+1795419958902,264,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,true,,475,200,13,13,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,264,0,0
+1795419958908,268,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,true,,12117,197,13,13,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,266,0,0
+1795419959098,94,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25790,188,13,13,https://kiem-thu-dam-bao-chat-luong.vercel.app/,92,0,63
+1795419958481,715,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-3,text,true,,14498,194,13,13,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,713,0,0
+1795419958423,786,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-1,text,true,,14498,194,12,12,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,785,0,0
+1795419958774,520,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,true,,751,202,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,520,0,0
+1795419958650,786,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,true,,14498,194,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,785,0,0
+1795419958948,500,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,true,,751,202,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,500,0,0
+1795419959192,264,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,true,,475,200,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,264,0,0
+1795419959437,30,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25791,188,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/,28,0,0
+1795419958975,516,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,true,,22653,192,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,514,0,0
+1795419958736,756,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-4,text,true,,14498,194,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,755,0,0
+1795419959295,256,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,true,,12117,197,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,256,0,0
+1795419959166,502,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,true,,751,202,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,502,0,0
+1795419959176,526,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,true,,22653,192,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,524,0,0
+1795419959631,91,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25778,188,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/,90,0,60
+1795419959468,267,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,true,,475,200,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,267,0,0
+1795419959448,291,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,true,,12117,197,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,288,0,0
+1795419959128,735,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-5,text,true,,14498,194,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,733,0,0
+1795419959456,522,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,true,,751,202,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,522,0,0
+1795419959723,268,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,true,,475,200,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,268,0,0
+1795419959669,344,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,true,,12117,197,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,343,0,0
+1795419959551,528,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,true,,22653,192,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,527,0,0
+1795419959736,511,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,true,,751,202,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,511,0,0
+1795419959978,273,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,true,,12117,197,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,272,0,0
+1795419960164,94,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25798,188,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/,92,0,63
+1795419959739,520,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,true,,22653,192,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,518,0,0
+1795419957636,2636,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,true,,22661,192,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,2634,0,0
+1795419959491,787,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-6,text,true,,14498,194,11,11,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,786,0,0
+1795419959703,742,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,true,,14498,194,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,741,0,0
+1795419960445,31,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25780,188,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/,28,0,0
+1795419959992,512,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,true,,751,202,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,511,0,0
+1795419960248,276,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,true,,12117,197,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,275,0,0
+1795419960258,268,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,true,,475,200,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,268,0,0
+1795419960015,524,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,true,,22653,192,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,522,0,0
+1795419958627,1962,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,true,,22653,192,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,1960,0,0
+1795419960476,276,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,true,,475,200,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,276,0,0
+1795419960252,500,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,true,,22653,192,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,496,0,0
+1795419960504,283,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,true,,12117,197,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,283,0,0
+1795419960079,771,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-7,text,true,,14498,194,10,10,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,769,0,0
+1795419960526,513,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,true,,751,202,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,513,0,0
+1795419960524,519,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,true,,22653,192,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,517,0,0
+1795419960260,785,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,true,,14498,194,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,784,0,0
+1795419960272,787,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-2,text,true,,14498,194,9,9,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,785,0,0
+1795419961045,31,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25779,188,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/,30,0,0
+1795419960539,725,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-8,text,true,,14498,194,8,8,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,723,0,0
+1795419960753,514,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,true,,751,202,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,513,0,0
+1795419960787,533,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,true,,22653,192,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,531,0,0
+1795419961039,311,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,true,,12117,197,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,311,0,0
+1795419961076,279,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,true,,475,200,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,279,0,0
+1795419960589,776,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,true,,14498,194,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,774,0,0
+1795419961365,35,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25798,188,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/,34,0,0
+1795419960753,758,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,true,,14498,194,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,757,0,0
+1795419961511,32,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25790,188,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/,30,0,0
+1795419961267,277,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,true,,12117,197,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,276,0,0
+1795419961400,272,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,true,,475,200,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,272,0,0
+1795419961043,721,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-9,text,true,,14498,194,7,7,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,718,0,0
+1795419961544,275,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,true,,475,200,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,275,0,0
+1795419961350,513,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,true,,22653,192,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,511,0,0
+1795419961356,525,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,true,,751,202,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,525,0,0
+1795419961544,491,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,true,,22653,192,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,489,0,0
+1795419961320,751,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,true,,14498,194,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,750,0,0
+1795419962071,30,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25778,188,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/,28,0,0
+1795419961882,285,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,true,,12117,197,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,284,0,0
+1795419961672,512,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,true,,751,202,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,512,0,0
+1795419961819,507,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,true,,751,202,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,506,0,0
+1795419962101,272,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,true,,475,200,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,272,0,0
+1795419962184,279,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,true,,12117,197,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,279,0,0
+1795419962326,280,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,true,,12117,197,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,278,0,0
+1795419961864,770,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,true,,14498,194,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,768,0,0
+1795419962634,31,01_GET_TrangChu,403,Forbidden,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25798,188,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/,29,0,0
+1795419962168,523,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,true,,22653,192,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,521,0,0
+1795419962035,727,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-11,text,true,,14498,194,6,6,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,726,0,0
+1795419962374,530,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,true,,751,202,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,530,0,0
+1795419962464,509,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,true,,22653,192,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,507,0,0
+1795419962666,312,02_GET_DanhSachSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,true,,475,200,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/products,312,0,0
+1795419962606,504,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,true,,22653,192,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,502,0,0
+1795419962904,263,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,true,,12117,197,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,262,0,0
+1795419962692,756,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-12,text,true,,14498,194,5,5,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,756,0,0
+1795419962979,518,03_GET_DanhMucSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,true,,751,202,4,4,https://kiem-thu-dam-bao-chat-luong.vercel.app/api/categories,518,0,0
+1795419962973,735,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-10,text,true,,14498,194,4,4,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,734,0,0
+1795419963167,543,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,true,,22653,192,3,3,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,542,0,0
+1795419963497,279,04_GET_ChiTietSanPham,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,true,,12117,197,3,3,https://kiem-thu-dam-bao-chat-luong.vercel.app/product/1,279,0,0
+1795419963110,758,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-13,text,true,,14498,194,3,3,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,757,0,0
+1795419963776,507,05_GET_DanhSachTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,true,,22653,192,2,2,https://kiem-thu-dam-bao-chat-luong.vercel.app/news,505,0,0
+1795419963711,777,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-14,text,true,,14498,194,2,2,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,776,0,0
+1795419964284,762,06_GET_ChiTietTinTuc,200,OK,TG01_Khach_Xem_Hang_Va_TinTuc 1-15,text,true,,14498,194,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/news/1,761,0,0
+1795419965049,94,07_GET_TimKiem_Canon,403,Forbidden,TG02_TimKiem_Va_MuaHang 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25788,201,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/?search=Canon,92,0,63
+1795419965143,42,08_GET_XemGioHang,200,OK,TG02_TimKiem_Va_MuaHang 2-1,text,true,,11988,192,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/cart,42,0,0
+1795419965185,49,09_GET_LichSuDonHang,200,OK,TG02_TimKiem_Va_MuaHang 2-1,text,true,,11941,194,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/orders,48,0,0
+1795419965235,30,07_GET_TimKiem_Canon,403,Forbidden,TG02_TimKiem_Va_MuaHang 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25788,201,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/?search=Canon,28,0,0
+1795419965265,36,08_GET_XemGioHang,200,OK,TG02_TimKiem_Va_MuaHang 2-1,text,true,,11988,192,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/cart,34,0,0
+1795419965301,46,09_GET_LichSuDonHang,200,OK,TG02_TimKiem_Va_MuaHang 2-1,text,true,,11941,194,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/orders,45,0,0
+1795419965850,95,07_GET_TimKiem_Canon,403,Forbidden,TG02_TimKiem_Va_MuaHang 2-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25792,201,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/?search=Canon,92,0,64
+1795419965946,44,08_GET_XemGioHang,200,OK,TG02_TimKiem_Va_MuaHang 2-2,text,true,,11988,192,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/cart,43,0,0
+1795419965990,42,09_GET_LichSuDonHang,200,OK,TG02_TimKiem_Va_MuaHang 2-2,text,true,,11941,194,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/orders,41,0,0
+1795419966032,30,07_GET_TimKiem_Canon,403,Forbidden,TG02_TimKiem_Va_MuaHang 2-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25792,201,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/?search=Canon,28,0,0
+1795419966063,39,08_GET_XemGioHang,200,OK,TG02_TimKiem_Va_MuaHang 2-2,text,true,,11988,192,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/cart,37,0,0
+1795419966102,59,09_GET_LichSuDonHang,200,OK,TG02_TimKiem_Va_MuaHang 2-2,text,true,,11941,194,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/orders,59,0,0
+1795419966650,94,07_GET_TimKiem_Canon,403,Forbidden,TG02_TimKiem_Va_MuaHang 2-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25778,201,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/?search=Canon,93,0,65
+1795419966745,44,08_GET_XemGioHang,200,OK,TG02_TimKiem_Va_MuaHang 2-3,text,true,,11988,192,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/cart,44,0,0
+1795419966790,41,09_GET_LichSuDonHang,200,OK,TG02_TimKiem_Va_MuaHang 2-3,text,true,,11941,194,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/orders,40,0,0
+1795419966831,31,07_GET_TimKiem_Canon,403,Forbidden,TG02_TimKiem_Va_MuaHang 2-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25778,201,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/?search=Canon,29,0,0
+1795419966862,42,08_GET_XemGioHang,200,OK,TG02_TimKiem_Va_MuaHang 2-3,text,true,,11988,192,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/cart,42,0,0
+1795419966905,36,09_GET_LichSuDonHang,200,OK,TG02_TimKiem_Va_MuaHang 2-3,text,true,,11941,194,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/orders,35,0,0
+1795419967448,92,07_GET_TimKiem_Canon,403,Forbidden,TG02_TimKiem_Va_MuaHang 2-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25795,201,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/?search=Canon,91,0,62
+1795419967541,35,08_GET_XemGioHang,200,OK,TG02_TimKiem_Va_MuaHang 2-4,text,true,,11988,192,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/cart,35,0,0
+1795419967577,40,09_GET_LichSuDonHang,200,OK,TG02_TimKiem_Va_MuaHang 2-4,text,true,,11941,194,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/orders,38,0,0
+1795419967617,30,07_GET_TimKiem_Canon,403,Forbidden,TG02_TimKiem_Va_MuaHang 2-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25795,201,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/?search=Canon,28,0,0
+1795419967647,35,08_GET_XemGioHang,200,OK,TG02_TimKiem_Va_MuaHang 2-4,text,true,,11988,192,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/cart,35,0,0
+1795419967683,34,09_GET_LichSuDonHang,200,OK,TG02_TimKiem_Va_MuaHang 2-4,text,true,,11941,194,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/orders,34,0,0
+1795419968250,94,07_GET_TimKiem_Canon,403,Forbidden,TG02_TimKiem_Va_MuaHang 2-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25798,201,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/?search=Canon,91,0,62
+1795419968345,39,08_GET_XemGioHang,200,OK,TG02_TimKiem_Va_MuaHang 2-5,text,true,,11988,192,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/cart,38,0,0
+1795419968385,40,09_GET_LichSuDonHang,200,OK,TG02_TimKiem_Va_MuaHang 2-5,text,true,,11941,194,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/orders,40,0,0
+1795419968425,33,07_GET_TimKiem_Canon,403,Forbidden,TG02_TimKiem_Va_MuaHang 2-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",25798,201,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/?search=Canon,32,0,0
+1795419968459,58,08_GET_XemGioHang,200,OK,TG02_TimKiem_Va_MuaHang 2-5,text,true,,11988,192,1,1,https://kiem-thu-dam-bao-chat-luong.vercel.app/cart,58,0,0
+1795419968517,33,09_GET_LichSuD
